@@ -89,7 +89,8 @@
 
 
 
-#### Django admin에 대해서 설명
+#### db 관리하기
+* Django admin에 대해서 설명  
 	> Django는 관리자가 존재
 	> localhost:8000/admin 으로 접속하면 관리자 페이지로 접속
 	> 보통 db를 관리하는 용도로 사용
